@@ -1,0 +1,5 @@
+:root{
+ --ink:#050505;--paper:#ededed;--grey:#dbdbdb;--white:#fff;
+ --line:#0002;--veil:#0009;--shadow:0 20px 60px #0003;
+ --round:999px;--gutter:max(16px,1.7vw)
+}

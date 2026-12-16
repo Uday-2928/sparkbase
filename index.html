@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Sparkbase — Funding and collaborators for your idea</title>
+<link rel="preload" as="image" href="/images/writing-poster.jpg">
+<link rel="stylesheet" href="/styles/tokens.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 18 18"><path d="M2 9H16M10 3L16 9L10 15"/></symbol>
+<symbol id="down" viewBox="0 0 18 18"><path d="M2 6L9 13L16 6"/></symbol>
+<symbol id="dots" viewBox="0 0 18 18"><path d="M2 6H16M2 12H16"/></symbol>
+<symbol id="plus" viewBox="0 0 18 18"><path d="M2 9H16M9 2V16"/></symbol>
+</svg>
+<header>
+ <a href="#top" class="logo" aria-label="Sparkbase home">sparkbase<span>:</span></a>
+ <nav aria-label="Main">
+  <button class="explore" aria-controls="categories" aria-expanded="false">Ideas <svg><use href="#down"/></svg></button>
+  <a href="#how">How it works <svg><use href="#arrow"/></svg></a>
+  <button class="pitch">Pitch your idea <svg><use href="#arrow"/></svg></button>
+  <button class="menu" aria-controls="sitemap" aria-expanded="false">Menu <svg><use href="#dots"/></svg></button>
+ </nav>
+ <div id="categories" hidden><a href="#ideas">All ideas</a><a href="#website">Websites</a><a href="#film">Film scripts</a><a href="#startup">Startups</a></div>
+ <div id="sitemap" hidden><a href="#top">Home</a><a href="#who">Who it’s for</a><a href="#how">How it works</a><a href="#ideas">Explore ideas</a><a href="#faq">FAQs</a><button class="pitch">Pitch your idea <svg><use href="#arrow"/></svg></button></div>
+</header>
+<main>
+<section class="hero">
+ <video src="/writing.mp4" poster="/images/writing-poster.jpg" muted playsinline loop preload="auto" aria-hidden="true"></video>
+ <button class="playback" aria-label="Pause writing video"></button>
+ <div class="statement">
+  <div class="intro"><span class="signal" aria-hidden="true"></span>For independent creators</div>
+  <h1 data-type>Your idea.|The backing to|make it real.</h1>
+  <p>Share your idea for a website, film or startup. Find backers to fund your first steps, mentors to guide you and collaborators to build it with you.</p>
+  <button class="pitch action">Pitch your idea <span><svg><use href="#arrow"/></svg></span></button>
+ </div>
+</section>
+<section id="who">
+ <h2>Sparkbase is for you if</h2>
+ <div data-type>You have|a script to|shoot</div>
+ <div data-type>You have|a website|to launch</div>
+ <div data-type>You need|a co-founder</div>
+ <div data-type>You want|to back|an idea</div>
+</section>
+<section class="story">
+ <div class="orbit">
+  <img loading="lazy" src="/images/film.jpg" alt="">
+  <img loading="lazy" src="/images/code.jpg" alt="">
+  <img loading="lazy" src="/images/plan.jpg" alt="">
+  <img loading="lazy" src="/images/team.jpg" alt="">
+  <img loading="lazy" src="/images/desk.jpg" alt="">
+  <div><h2 data-type>What would|you make with|a little help?</h2>
+  <p>Maybe you’ve written a short film and need a camera for the weekend. Maybe you’ve sketched a website and need someone to write the code. Start with the one thing you’re missing.</p></div>
+ </div>
+</section>
+<section id="how">
+ <div class="lead"><div>How Sparkbase works<h2 data-type>Three steps from|pitch to project.</h2></div>
+ <p>You can start with a rough idea. Describe what you want to make, ask for specific help and choose a first milestone that’s small enough to finish.</p></div>
+ <div class="switch"><button aria-label="Previous step"><svg><use href="#arrow"/></svg></button><button aria-label="Next step"><svg><use href="#arrow"/></svg></button></div>
+ <div class="track">
+  <article>Step 01<h3 data-type>Share your idea</h3><p>Tell people what you want to make, who it’s for and what you’ve tried so far.</p><button aria-label="More about pitching"><svg><use href="#plus"/></svg></button></article>
+  <article>Step 02<h3 data-type>Find your people</h3><p>Ask for a mentor, a collaborator or funding for a specific part of your project.</p><button aria-label="More about finding support"><svg><use href="#plus"/></svg></button></article>
+  <article>Step 03<h3 data-type>Make a first draft</h3><p>Choose a first step together. Try a table read, a landing page or a demo.</p><button aria-label="More about first drafts"><svg><use href="#plus"/></svg></button></article>
+ </div>
+</section>
+<section class="showcase">
+ <div id="art"><canvas aria-label="Drag to rotate the 3D sculpture"></canvas></div>
+ <div class="switch"><button aria-label="Previous sculpture"><svg><use href="#arrow"/></svg></button><output>01 / 02</output><button aria-label="Next sculpture"><svg><use href="#arrow"/></svg></button></div>
+</section>
+<section id="ideas">
+ <div class="center">Explore ideas<h2 data-type>Projects looking|for support.</h2><p>Three sample pitches from different fields.</p></div>
+ <div class="projects">
+ <article id="website"><img loading="lazy" src="/images/web.jpg" alt=""><div>Website<h3 data-type>Borrow|next door</h3><p>A neighborhood library for tools that spend most of the year in a drawer.</p><strong>Looking for a web developer</strong></div></article>
+ <article id="film"><img loading="lazy" src="/images/camera.jpg" alt=""><div>Short film<h3 data-type>Last train|home</h3><p>Two strangers stuck on a platform tell each other the lives they wish they had.</p><strong>Seeking funding for a night shoot</strong></div></article>
+ <article id="startup"><img loading="lazy" src="/images/team.jpg" alt=""><div>Startup<h3 data-type>Second|harvest</h3><p>A pickup service connecting small farms with restaurants looking for surplus produce.</p><strong>Looking for a logistics mentor</strong></div></article>
+ </div>
+</section>
+<section id="faq">
+ <h2 data-type>Questions|and answers.</h2>
+ <div><details><summary>Do I need a prototype?</summary>No. Start with a short description and one thing you need help with.</details>
+ <details><summary>Can I pitch something other than a startup?</summary>Yes. Scripts, websites, community projects and creative experiments are welcome.</details>
+ <details><summary>Is funding guaranteed?</summary>No. A pitch helps explain what you need. Backers decide which projects they want to support.</details>
+ <details><summary>Who can see my pitch?</summary>This preview saves drafts only in this browser. Nothing is published or sent to backers.</details></div>
+</section>
+<footer>
+ <div class="end"><img loading="lazy" src="/images/ink.jpg" alt=""><h2 data-type>What is|your idea?</h2><button class="pitch action">Pitch your idea <span><svg><use href="#arrow"/></svg></span></button></div>
+ <div class="links"><a href="#top" class="logo">sparkbase<span>:</span></a><a href="#how">How it works</a><a href="#ideas">Explore ideas</a><a href="#faq">FAQs</a><a href="#top">Back to top ↑</a></div>
+</footer>
+</main>
+<dialog id="step"><button class="close" aria-label="Close">×</button><h3></h3><p></p><button class="pitch">Pitch your idea <svg><use href="#arrow"/></svg></button></dialog>
+<dialog id="draft" aria-labelledby="title"><button class="close" aria-label="Close">×</button><h3 id="title" data-type>Pitch your idea</h3><p>Save a private draft in this browser.</p><form>
+<label>Project name<input name="project" required maxlength="80"></label><label>What do you want to make?<textarea name="idea" required rows="4"></textarea></label><label>What do you need most?<select name="need"><option>Funding</option><option>Mentorship</option><option>Collaborators</option></select></label><button>Save draft</button><output aria-live="polite"></output></form></dialog>
+<script type="module" src="/main.js"></script>
+</body></html>
+
+
